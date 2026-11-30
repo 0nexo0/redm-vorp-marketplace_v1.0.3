@@ -1,0 +1,13 @@
+{
+  "name": "redm-vorp-marketplace",
+  "owner": {
+    "name": "RedM VORP Team"
+  },
+  "plugins": [
+    {
+      "name": "redm-vorp",
+      "source": "./plugins/redm-vorp",
+      "description": "Zero-hallucination RedM development for VORP and RSG Core: codebase map, verified APIs (official docs + local reference cache), Tebex/escrow, debug/test workflow, enforced CHANGELOG."
+    }
+  ]
+}

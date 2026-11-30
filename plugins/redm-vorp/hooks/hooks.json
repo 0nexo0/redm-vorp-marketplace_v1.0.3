@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/changelog-guard.sh" }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          { "type": "command", "command": "f=$(cat | grep -oE '\"file_path\"[[:space:]]*:[[:space:]]*\"[^\"]+\\.lua\"' | head -1 | sed -E 's/.*\"([^\"]+)\"$/\\1/'); [ -n \"$f\" ] && bash ${CLAUDE_PLUGIN_ROOT}/scripts/lint-lua.sh \"$f\" >&2 || true" }
+        ]
+      }
+    ]
+  }
+}

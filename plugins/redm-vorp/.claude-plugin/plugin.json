@@ -1,0 +1,20 @@
+{
+  "name": "redm-vorp",
+  "version": "1.3.0",
+  "description": "RedM (RDR2 roleplay) dev kit for VORP and RSG Core: scoped reference sources, local reference cache, Context7, codebase mapper, Tebex/escrow, changelog guard, debug/test commands.",
+  "author": {
+    "name": "RedM VORP Team"
+  },
+  "keywords": [
+    "redm",
+    "rdr2",
+    "vorp",
+    "lua",
+    "fivem",
+    "cfx",
+    "tebex",
+    "escrow",
+    "rsg",
+    "rsgcore"
+  ]
+}
